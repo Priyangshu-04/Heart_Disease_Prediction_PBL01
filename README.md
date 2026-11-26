@@ -1,6 +1,3 @@
-# Heart_Disease_Prediction_PBL01
-
-```markdown
 # 🫀 Diagnostic Intelligence: Heart Disease Prediction & Patient Risk Profiling
 
 > **Section E (Sec-E) Project Showcase**  
@@ -25,12 +22,8 @@ Cardiovascular diseases are the leading cause of mortality globally. Traditional
 
 Our model translates **9 critical patient vectors** into predictive features:
 
-```
-  [ Demographics ] ────────►  Age, Gender
-  [ Symptomatology ] ──────►  Chest Pain (CP), Exercise-Induced Angina (ExAng)
-  [ Cardiovascular ] ──────►  Systolic Blood Pressure (BP), Serum Cholesterol (Chol), Max Heart Rate (MaxHR)
-  [ Electrocardiography ] ─►  ST Depression (Oldpeak), Fasting Blood Sugar (FBS)
-```
+[ Demographics ] ────────► Age, Gender [ Symptomatology ] ──────► Chest Pain (CP), Exercise-Induced Angina (ExAng) [ Cardiovascular ] ──────► Systolic Blood Pressure (BP), Serum Cholesterol (Chol), Max Heart Rate (MaxHR) [ Electrocardiography ] ─► ST Depression (Oldpeak), Fasting Blood Sugar (FBS)
+
 
 ---
 
@@ -75,4 +68,3 @@ The project features an interactive workspace that lets you modify clinical para
 4. Locates the **Top 3 most clinically similar cases** from the UCI registry for diagnostic validation.
 
 *Execute the Interactive Dashboard cell below to test real-world scenarios!*
-```
